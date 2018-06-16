@@ -47,6 +47,7 @@ Erebus Mobs:
 - Velvet Worm
 - Wasp
 - Zombie Ant
+
 Aether Mobs:
 - Aechor Plant
 - Battle Sentry
@@ -61,17 +62,20 @@ Aether Mobs:
 - Sentry Guardian
 - Slider Host Mimic
 - Slider
+
 Beneath Mobs:
 - R3koids (Raiders)
 - Grue (Only in dark places)
 - Skeletons (with armor and weapons)
 - Zombie (with armor and weapons)
 - Spiders (with more health)
+
 End Mobs:
 - End Dragon (Vanilla)
 - Chaos Guardian (Draconic Evolution)
 - Endermen (Vanilla)
 - Shulker (Vanilla)
+
 Nether Mobs:
 - Endermen (Vanilla)
 - Skeleton (with armor and weapons)
@@ -80,6 +84,7 @@ Nether Mobs:
 - Blaze (knock-back ability)
 - Ghast (Vanilla)
 - Magma Cube (Vanilla)
+
 Summoned Mobs:
 - Wither (Vanilla)
 - Gaia Guardian I (Botania)
