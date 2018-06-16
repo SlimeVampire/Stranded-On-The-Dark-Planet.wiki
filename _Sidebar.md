@@ -1,1 +1,1 @@
-Sponsors and Contributers
+Sponsors and Contributors
