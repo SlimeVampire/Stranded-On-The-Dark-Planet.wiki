@@ -5,6 +5,7 @@ Wasteland Mobs:
 - Zombie (with armor and weapons) (https://minecraft.gamepedia.com/Zombie)
 - Spiders (with more health) (https://minecraft.gamepedia.com/Spider_Jockey)
 - Creeper (Vanilla) (https://minecraft.gamepedia.com/Creeper)
+
 Erebus Mobs:
 - Antlion (http://the-erebus.wikia.com/wiki/Antlion)
 - Antlion Overlord (http://the-erebus.wikia.com/wiki/Antlion_Overlord)
