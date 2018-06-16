@@ -64,8 +64,8 @@ Aether Mobs:
 - Slider
 
 Beneath Mobs:
-- R3koids (Raiders)
-- Grue (Only in dark places)
+- R3koids (Raiders) (https://minecraft.curseforge.com/projects/raiders)
+- Grue (Only in dark places) (https://minecraft.curseforge.com/projects/grue)
 - Skeletons (with armor and weapons)
 - Zombie (with armor and weapons)
 - Spiders (with more health)
