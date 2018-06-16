@@ -1,12 +1,13 @@
 Wasteland Mobs:
-- R3koids (Raiders)
-- Grue (Only in dark places)
-- Skeletons (with armor and weapons)
-- Zombie (with armor and weapons)
-- Spiders (with more health)
+- R3koids (Raiders) (https://minecraft.curseforge.com/projects/raiders)
+- Grue (Only in dark places) (https://minecraft.curseforge.com/projects/grue)
+- Skeletons (with armor and weapons) (https://minecraft.gamepedia.com/Skeleton)
+- Zombie (with armor and weapons) (https://minecraft.gamepedia.com/Zombie)
+- Spiders (with more health) (https://minecraft.gamepedia.com/Spider_Jockey)
+- Creeper (Vanilla) (https://minecraft.gamepedia.com/Creeper)
 Erebus Mobs:
-- Antlion
-- Antlion Overlord
+- Antlion (http://the-erebus.wikia.com/wiki/Antlion)
+- Antlion Overlord (http://the-erebus.wikia.com/wiki/Antlion_Overlord)
 - Ants
 - Beetle
 - Black Widow
